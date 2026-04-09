@@ -18,12 +18,9 @@ class Product extends Model
         'image'
     ];
 
-    protected function price(): Attribute
-    {
-        return Attribute::make(
-            get: fn ($value) => number_format($value, 2),
-        );
-    }
+    protected $casts = [
+        'price' => 'decimal:2',
+    ];
 
     public function category()
     {

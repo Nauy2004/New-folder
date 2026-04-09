@@ -7,7 +7,7 @@
     <div class="flex justify-between items-start mb-8">
         <div>
             <h1 class="text-3xl font-bold text-gray-900">{{ $product->name }}</h1>
-            <p class="text-2xl text-blue-600 font-semibold mt-2">${{ number_format($product->price, 2) }}</p>
+            <p class="text-2xl text-blue-600 font-semibold mt-2">${{ number_format((float) $product->price, 2) }}</p>
         </div>
         <div class="text-right">
             <a href="{{ route('products.edit', $product) }}" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 mr-2">Edit</a>
